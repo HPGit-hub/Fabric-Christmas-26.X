@@ -30,6 +30,34 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .group("bells")
                         .save(output);
 
+                shapeless(RecipeCategory.FOOD, ModItems.GINGERBREAD_MAN, 4)
+                        .requires(ModItems.GINGERBREAD)
+                        .unlockedBy(getHasName(ModItems.GINGERBREAD), has(ModItems.GINGERBREAD))
+                        .group("gingerbread")
+                        .save(output);
+
+                shaped(RecipeCategory.FOOD, ModItems.CANDY_CANE, 3)
+                        .pattern("P")
+                        .pattern("P")
+                        .pattern("P")
+                        .define('P', ModItems.PEPPERMINT)
+                        .unlockedBy(getHasName(ModItems.PEPPERMINT), has(ModItems.PEPPERMINT))
+                        .group("candy")
+                        .save(output);
+
+                shapeless(RecipeCategory.FOOD, ModItems.PEPPERMINT, 4)
+                        .requires(ModItems.MINT)
+                        .requires(Items.SUGAR)
+                        .requires(Items.DYE.red())
+                        .requires(Items.DYE.white())
+                        .unlockedBy(getHasName(ModItems.MINT), has(ModItems.MINT))
+                        .save(output);
+                shapeless(RecipeCategory.FOOD, ModItems.GINGERBREAD)
+                        .requires(ModItems.GINGER)
+                        .requires(Items.SUGAR)
+                        .requires(Items.WHEAT)
+                        .unlockedBy(getHasName(ModItems.GINGER), has(ModItems.GINGER))
+                        .save(output);
             }
         };
     }

@@ -17,6 +17,12 @@ public class ModCreativeModeTabs {
                     .title(Component.translatable("tab.christmasmod.christmas"))
                     .displayItems((parameters, output) -> {
                         output.accept(ModItems.JINGLE_BELL);
+                        output.accept(ModItems.GINGER);
+                        output.accept(ModItems.GINGERBREAD);
+                        output.accept(ModItems.GINGERBREAD_MAN);
+                        output.accept(ModItems.MINT);
+                        output.accept(ModItems.PEPPERMINT);
+                        output.accept(ModItems.CANDY_CANE);
 
                     }).build());
 
