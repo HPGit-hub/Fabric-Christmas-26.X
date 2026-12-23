@@ -58,6 +58,35 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .requires(Items.WHEAT)
                         .unlockedBy(getHasName(ModItems.GINGER), has(ModItems.GINGER))
                         .save(output);
+
+                shapeless(RecipeCategory.FOOD, ModItems.HOT_COCOA)
+                        .requires(Items.COCOA_BEANS)
+                        .requires(Items.SUGAR)
+                        .requires(Items.WATER_BUCKET)
+                        .requires(ModItems.MUG)
+                        .unlockedBy(getHasName(Items.COCOA_BEANS), has(Items.COCOA_BEANS))
+                        .save(output);
+                shapeless(RecipeCategory.FOOD, ModItems.APPLE_CIDER)
+                        .requires(Items.APPLE)
+                        .requires(Items.SUGAR)
+                        .requires(Items.WATER_BUCKET)
+                        .requires(ModItems.MUG)
+                        .unlockedBy(getHasName(Items.APPLE), has(Items.APPLE))
+                        .save(output);
+                shapeless(RecipeCategory.FOOD, ModItems.EGGNOG)
+                        .requires(Items.EGG)
+                        .requires(Items.SUGAR)
+                        .requires(Items.MILK_BUCKET)
+                        .requires(ModItems.MUG)
+                        .unlockedBy(getHasName(Items.EGG), has(Items.EGG))
+                        .save(output);
+
+                shaped(RecipeCategory.FOOD, ModItems.MUG)
+                        .pattern("b b")
+                        .pattern("bb ")
+                        .define('b', Items.BRICK)
+                        .unlockedBy(getHasName(Items.BRICK), has(Items.BRICK))
+                        .save(output);
             }
         };
     }

@@ -5,6 +5,7 @@ import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.model.ModelTemplates;
+import net.rootbeerorange.christmasmod.blocks.ModBlocks;
 import net.rootbeerorange.christmasmod.item.ModItems;
 
 public class ModModelProvider extends FabricModelProvider {
@@ -15,6 +16,12 @@ public class ModModelProvider extends FabricModelProvider {
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockModelGenerators) {
 
+        blockModelGenerators.createMultiface(ModBlocks.RED_GREEN_LIGHTS);
+        blockModelGenerators.createMultiface(ModBlocks.YELLOW_BLUE_LIGHTS);
+        blockModelGenerators.createMultiface(ModBlocks.BLUE_LIGHTS);
+        blockModelGenerators.createMultiface(ModBlocks.GREEN_LIGHTS);
+        blockModelGenerators.createMultiface(ModBlocks.RED_LIGHTS);
+        blockModelGenerators.createMultiface(ModBlocks.YELLOW_LIGHTS);
     }
 
     @Override
@@ -26,5 +33,9 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerators.generateFlatItem(ModItems.CANDY_CANE, ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.MINT, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.GINGER, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.MUG, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.HOT_COCOA, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.EGGNOG, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.APPLE_CIDER, ModelTemplates.FLAT_ITEM);
     }
 }

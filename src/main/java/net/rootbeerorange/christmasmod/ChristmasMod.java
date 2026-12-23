@@ -4,6 +4,7 @@ import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
 
+import net.rootbeerorange.christmasmod.blocks.ModBlocks;
 import net.rootbeerorange.christmasmod.creativemodetab.ModCreativeModeTabs;
 import net.rootbeerorange.christmasmod.item.ModItems;
 import org.slf4j.Logger;
@@ -18,6 +19,7 @@ public class ChristmasMod implements ModInitializer {
 		ModCreativeModeTabs.registerModCreativeModeTabs();
 
 		ModItems.registerModItems();
+		ModBlocks.registerModBlocks();
 	}
 
 	public static Identifier id(String path) {

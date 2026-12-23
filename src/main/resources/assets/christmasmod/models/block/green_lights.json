@@ -1,0 +1,17 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "christmasmod:block/green_lights",
+    "green_lights": "christmasmod:block/green_lights"
+  },
+  "elements": [
+    {
+      "from": [ 0, 0, 0 ],
+      "to": [ 16, 16, 0 ],
+      "faces": {
+        "north": { "uv": [ 16, 0, 0, 16 ], "texture": "#green_lights" },
+        "south": { "uv": [ 0, 0, 16, 16 ], "texture": "#green_lights" }
+      }
+    }
+  ]
+}

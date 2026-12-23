@@ -6,6 +6,17 @@
   "item.christmasmod.peppermint": "Peppermint",
   "item.christmasmod.candy_cane": "Candy Cane",
   "item.christmasmod.mint": "Mint",
+  "item.christmasmod.mug": "Mug",
+  "item.christmasmod.hot_cocoa": "Hot Cocoa",
+  "item.christmasmod.eggnog": "Eggnog",
+  "item.christmasmod.apple_cider": "Apple Cider",
+
+  "block.christmasmod.red_green_lights": "Red and Green Lights",
+  "block.christmasmod.yellow_blue_lights": "Yellow and Blue Lights",
+  "block.christmasmod.red_lights": "Red Lights",
+  "block.christmasmod.yellow_lights": "Yellow Lights",
+  "block.christmasmod.green_lights": "Green Lights",
+  "block.christmasmod.blue_lights": "Blue Lights",
 
   "tab.christmasmod.christmas": "Christmas Items"
 }

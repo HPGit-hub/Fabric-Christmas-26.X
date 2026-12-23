@@ -6,6 +6,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.component.Consumables;
 import net.rootbeerorange.christmasmod.ChristmasMod;
 import net.rootbeerorange.christmasmod.food.ModFoods;
 
@@ -26,6 +27,19 @@ public class ModItems {
             .food(ModFoods.MINT)));
     public static final Item GINGER = registerItem("ginger", properties -> new Item(properties
             .food(ModFoods.GINGER)));
+    public static final Item MUG = registerItem("mug", Item::new);
+    public static final Item HOT_COCOA = registerItem("hot_cocoa", properties -> new Item(properties
+            .food(ModFoods.HOT_COCOA, Consumables.defaultDrink().build())
+            .stacksTo(1)
+            .usingConvertsTo(ModItems.MUG)));
+    public static final Item EGGNOG = registerItem("eggnog", properties -> new Item(properties
+            .food(ModFoods.EGGNOG, Consumables.defaultDrink().build())
+            .stacksTo(1)
+            .usingConvertsTo(ModItems.MUG)));
+    public static final Item APPLE_CIDER = registerItem("apple_cider", properties -> new Item(properties
+            .food(ModFoods.APPLE_CIDER, Consumables.defaultDrink().build())
+            .stacksTo(1)
+            .usingConvertsTo(ModItems.MUG)));
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function)
     {

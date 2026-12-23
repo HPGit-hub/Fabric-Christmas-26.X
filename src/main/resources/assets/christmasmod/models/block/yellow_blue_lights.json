@@ -1,0 +1,17 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "christmasmod:block/yellow_blue_lights",
+    "yellow_blue_lights": "christmasmod:block/yellow_blue_lights"
+  },
+  "elements": [
+    {
+      "from": [ 0, 0, 0 ],
+      "to": [ 16, 16, 0 ],
+      "faces": {
+        "north": { "uv": [ 16, 0, 0, 16 ], "texture": "#yellow_blue_lights" },
+        "south": { "uv": [ 0, 0, 16, 16 ], "texture": "#yellow_blue_lights" }
+      }
+    }
+  ]
+}

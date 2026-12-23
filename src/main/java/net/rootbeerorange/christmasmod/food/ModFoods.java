@@ -14,6 +14,9 @@ public class ModFoods {
     public static final FoodProperties CANDY_CANE = new FoodProperties.Builder().nutrition(5).saturationModifier(0.2f).build();
     public static final FoodProperties MINT = new FoodProperties.Builder().nutrition(3).saturationModifier(0.5f).build();
     public static final FoodProperties GINGER = new FoodProperties.Builder().nutrition(3).saturationModifier(0.7f).build();
+    public static final FoodProperties HOT_COCOA = new FoodProperties.Builder().nutrition(5).saturationModifier(0.6f).build();
+    public static final FoodProperties EGGNOG = new FoodProperties.Builder().nutrition(5).saturationModifier(0.6f).build();
+    public static final FoodProperties APPLE_CIDER = new FoodProperties.Builder().nutrition(5).saturationModifier(0.6f).build();
 
     public static final Consumable GINGERBREAD_MAN_CONSUMABLE = Consumables.defaultFood()
             .onConsume(new ApplyStatusEffectsConsumeEffect(new MobEffectInstance(MobEffects.SPEED, 100), 0.5f)).build();
