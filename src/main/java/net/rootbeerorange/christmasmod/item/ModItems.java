@@ -5,9 +5,11 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.component.Consumables;
 import net.rootbeerorange.christmasmod.ChristmasMod;
+import net.rootbeerorange.christmasmod.blocks.ModBlocks;
 import net.rootbeerorange.christmasmod.food.ModFoods;
 
 import java.util.function.Function;
@@ -23,10 +25,10 @@ public class ModItems {
             .food(ModFoods.PEPPERMINT)));
     public static final Item CANDY_CANE = registerItem("candy_cane", properties -> new Item(properties
             .food(ModFoods.CANDY_CANE, ModFoods.CANDY_CANE_CONSUMABLE)));
-    public static final Item MINT = registerItem("mint", properties -> new Item(properties
-            .food(ModFoods.MINT)));
-    public static final Item GINGER = registerItem("ginger", properties -> new Item(properties
-            .food(ModFoods.GINGER)));
+    public static final Item MINT = registerItem("mint", properties -> new BlockItem(ModBlocks.MINT_BUSH, properties
+            .food(ModFoods.MINT).useItemDescriptionPrefix()));
+    public static final Item GINGER = registerItem("ginger", properties -> new BlockItem(ModBlocks.GINGER_CROP,
+            properties.food(ModFoods.GINGER).useItemDescriptionPrefix()));
     public static final Item MUG = registerItem("mug", Item::new);
     public static final Item HOT_COCOA = registerItem("hot_cocoa", properties -> new Item(properties
             .food(ModFoods.HOT_COCOA, Consumables.defaultDrink().build())
